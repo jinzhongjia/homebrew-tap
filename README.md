@@ -1,6 +1,11 @@
 # jinzhongjia/homebrew-tap
 
-Homebrew formulae of [zig-analyzer](https://github.com/jinzhongjia/zig-analyzer), a Zig language server.
+Homebrew formulae and casks:
+
+- [zig-analyzer](https://github.com/jinzhongjia/zig-analyzer), a Zig language server (formula)
+- [NX2Apple](https://github.com/LNPANDY/NX2Apple), a build frontend for porting Switch games to Apple silicon (cask)
+
+## zig-analyzer
 
 ```sh
 brew install jinzhongjia/tap/zig-analyzer
@@ -10,3 +15,11 @@ brew upgrade zig-analyzer
 The formula installs the ReleaseSafe build of the latest release on macOS and Linux (x86_64 and aarch64). zig-analyzer needs Zig 0.17.0 or 0.17.1 in `PATH`.
 
 `Formula/zig-analyzer.rb` is written by `zig build homebrew-formula` (`tools/homebrew_formula.zig`) in the zig-analyzer repository, and the release workflow there commits it for each release. Change the tool, not the formula.
+
+## NX2Apple
+
+```sh
+brew install --cask jinzhongjia/tap/nx2apple
+```
+
+Apple silicon only, macOS 13 or later. Upstream ships an ad-hoc signed app, so the cask strips the quarantine attribute after install. The app updates itself; to bump the cask by hand, run `brew bump-cask-pr --version <new> jinzhongjia/tap/nx2apple` or edit `version` and `sha256` in `Casks/nx2apple.rb`.
