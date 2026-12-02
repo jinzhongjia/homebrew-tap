@@ -4,6 +4,7 @@ Homebrew formulae and casks:
 
 - [zig-analyzer](https://github.com/jinzhongjia/zig-analyzer), a Zig language server (formula)
 - [NX2Apple](https://github.com/LNPANDY/NX2Apple), a build frontend for porting Switch games to Apple silicon (cask)
+- [Magpie](https://github.com/yetone/magpie), an AI subscription gateway for coding agents (cask)
 
 ## zig-analyzer
 
@@ -23,3 +24,11 @@ brew install --cask jinzhongjia/tap/nx2apple
 ```
 
 Apple silicon only, macOS 13 or later. Upstream ships an ad-hoc signed app, so the cask strips the quarantine attribute after install. The app updates itself; to bump the cask by hand, run `brew bump-cask-pr --version <new> jinzhongjia/tap/nx2apple` or edit `version` and `sha256` in `Casks/nx2apple.rb`.
+
+## Magpie
+
+```sh
+brew install --cask jinzhongjia/tap/magpie
+```
+
+Magpie supports macOS 12 or later on Apple silicon and Intel. The app updates itself; to bump the cask by hand, edit `version` and both architecture-specific `sha256` values in `Casks/magpie.rb`.
