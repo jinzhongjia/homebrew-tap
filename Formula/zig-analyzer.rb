@@ -11,23 +11,23 @@ class ZigAnalyzer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jinzhongjia/zig-analyzer/releases/download/v0.5.4/zig-analyzer-v0.5.4-aarch64-macos-ReleaseSafe.tar.gz"
-      sha256 "0284cf6aa9af97ab5912b925773e653fe95b5f61c4dbe86ea5d3a02105bb76c2"
+      url "https://github.com/jinzhongjia/zig-analyzer/releases/download/v0.5.5/zig-analyzer-v0.5.5-aarch64-macos-ReleaseSafe.tar.gz"
+      sha256 "a0970add7325f6e09a3a0aeb6b1101f84c0d545459ffd028f50ee1b0a78f5e98"
     end
     on_intel do
-      url "https://github.com/jinzhongjia/zig-analyzer/releases/download/v0.5.4/zig-analyzer-v0.5.4-x86_64-macos-ReleaseSafe.tar.gz"
-      sha256 "9fe1ce4b6f8bb76b32ed2b221fcf253067f8c5d536c2143201f41d6066a608f7"
+      url "https://github.com/jinzhongjia/zig-analyzer/releases/download/v0.5.5/zig-analyzer-v0.5.5-x86_64-macos-ReleaseSafe.tar.gz"
+      sha256 "e3632cb7da6b1a4dbca60ed1444f34f7b2695255473342790cdc718ae32b6056"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jinzhongjia/zig-analyzer/releases/download/v0.5.4/zig-analyzer-v0.5.4-aarch64-linux-ReleaseSafe.tar.gz"
-      sha256 "680eca3bea13db4ce1902fd0971a275a2570637e083355d04142cf041f7e5641"
+      url "https://github.com/jinzhongjia/zig-analyzer/releases/download/v0.5.5/zig-analyzer-v0.5.5-aarch64-linux-ReleaseSafe.tar.gz"
+      sha256 "7ceedbe11919a10a0db52a18660b288c5bb805336c900b546b3b27dd384216ec"
     end
     on_intel do
-      url "https://github.com/jinzhongjia/zig-analyzer/releases/download/v0.5.4/zig-analyzer-v0.5.4-x86_64-linux-ReleaseSafe.tar.gz"
-      sha256 "aeccba122fa93bc0ac303b0f751770398b4e3ab4438d854b0b2c9c346c4ddd8e"
+      url "https://github.com/jinzhongjia/zig-analyzer/releases/download/v0.5.5/zig-analyzer-v0.5.5-x86_64-linux-ReleaseSafe.tar.gz"
+      sha256 "c86b49c65ada8e3bc7e34235d94c0767b2d831d5ef0a71bed4b0087340138921"
     end
   end
 
