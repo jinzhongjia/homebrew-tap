@@ -18,4 +18,11 @@ cask "tailremote" do
 
   app "TailRemote.app"
   binary "#{appdir}/TailRemote.app/Contents/MacOS/TailRemote", target: "tailremote"
+
+  caveats <<~EOS
+    To reach this Mac outside your LAN, install Tailscale and sign in:
+      brew install --cask tailscale-app
+
+    LAN or other VPNs (EasyTier, WireGuard) need no Tailscale; use the LAN / VPN tab.
+  EOS
 end
