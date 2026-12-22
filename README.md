@@ -4,6 +4,7 @@ Homebrew formulae and casks:
 
 - [zig-analyzer](https://github.com/jinzhongjia/zig-analyzer), a Zig language server (formula)
 - [TailRemote](https://github.com/LewisOrton/tailremote), a browser-based remote desktop host over Tailscale or LAN (cask)
+- [BoltTorrent](https://github.com/Piwqust/BoltTorrent), a BitTorrent client with a qBittorrent-compatible Web API (cask)
 - [NX2Apple](https://github.com/LNPANDY/NX2Apple), a build frontend for porting Switch games to Apple silicon (cask)
 
 ## zig-analyzer
@@ -32,3 +33,11 @@ brew install --cask jinzhongjia/tap/nx2apple
 ```
 
 Apple silicon only, macOS 13 or later. Upstream ships an ad-hoc signed app, so the cask strips the quarantine attribute after install. The app updates itself; to bump the cask by hand, run `brew bump-cask-pr --version <new> jinzhongjia/tap/nx2apple` or edit `version` and `sha256` in `Casks/nx2apple.rb`.
+
+## BoltTorrent
+
+```sh
+brew install --cask jinzhongjia/tap/bolttorrent
+```
+
+macOS 13 or later, Apple silicon or Intel (the cask picks the per-architecture DMG, not the universal one). Upstream ships an ad-hoc signed, not notarized app, so the cask strips the quarantine attribute after install. The app only tells you about new versions; update with `brew upgrade --cask bolttorrent`. The `bolttorrent` command (headless mode, `--help`) is linked into `PATH`. To bump the cask by hand, run `brew bump-cask-pr --version <new> jinzhongjia/tap/bolttorrent` or edit `version` and both `sha256` values in `Casks/bolttorrent.rb`.
