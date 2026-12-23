@@ -3,6 +3,8 @@
 Homebrew formulae and casks:
 
 - [zig-analyzer](https://github.com/jinzhongjia/zig-analyzer), a Zig language server (formula)
+- [noop](https://github.com/jinzhongjia/noop), the daemon and CLI of a Noop agent fleet (formula)
+- [Noop](https://github.com/jinzhongjia/noop), the macOS client of a Noop fleet (cask `noop-app`)
 - [TailRemote](https://github.com/LewisOrton/tailremote), a browser-based remote desktop host over Tailscale or LAN (cask)
 - [BoltTorrent](https://github.com/Piwqust/BoltTorrent), a BitTorrent client with a qBittorrent-compatible Web API (cask)
 - [NX2Apple](https://github.com/LNPANDY/NX2Apple), a build frontend for porting Switch games to Apple silicon (cask)
@@ -17,6 +19,22 @@ brew upgrade zig-analyzer
 The formula installs the ReleaseSafe build of the latest release on macOS and Linux (x86_64 and aarch64). zig-analyzer needs Zig 0.17.0 or 0.17.1 in `PATH`.
 
 `Formula/zig-analyzer.rb` is written by `zig build homebrew-formula` (`tools/homebrew_formula.zig`) in the zig-analyzer repository, and the release workflow there commits it for each release. Change the tool, not the formula.
+
+## noop
+
+```sh
+brew install jinzhongjia/tap/noop
+```
+
+The daemon and CLI of [Noop](https://github.com/jinzhongjia/noop), one self-contained binary for macOS and Linux (x86_64 and arm64). Join a machine with `noop init`, then run the daemon in the background with `brew services start noop` (Noop registers no service of its own); after `brew upgrade noop`, run `brew services restart noop`, which waits for running tasks. Setup is in the repository's `docs/deploy.md`. To bump the formula, edit `version` and the four `sha256` values in `Formula/noop.rb` from the release's `SHA256SUMS`.
+
+## Noop (app)
+
+```sh
+brew install --cask jinzhongjia/tap/noop-app
+```
+
+Apple silicon only, macOS 14 or later. The app is ad-hoc signed and not notarized, so the cask strips the quarantine attribute after install. It does not update itself: update with `brew upgrade --cask noop-app`. To bump the cask, edit `version` and `sha256` in `Casks/noop-app.rb`.
 
 ## TailRemote
 
