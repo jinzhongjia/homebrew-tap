@@ -5,6 +5,7 @@ Homebrew formulae and casks:
 - [zig-analyzer](https://github.com/jinzhongjia/zig-analyzer), a Zig language server (formula)
 - [noop](https://github.com/jinzhongjia/noop), the daemon and CLI of a Noop agent fleet (formula)
 - [Noop](https://github.com/jinzhongjia/noop), the macOS client of a Noop fleet (cask `noop-app`)
+- [Nex](https://github.com/huacnlee/nex), a cross-platform terminal with persistent sessions, tabs and splits (cask)
 - [TailRemote](https://github.com/LewisOrton/tailremote), a browser-based remote desktop host over Tailscale or LAN (cask)
 - [BoltTorrent](https://github.com/Piwqust/BoltTorrent), a BitTorrent client with a qBittorrent-compatible Web API (cask)
 - [NX2Apple](https://github.com/LNPANDY/NX2Apple), a build frontend for porting Switch games to Apple silicon (cask)
@@ -35,6 +36,14 @@ brew install --cask jinzhongjia/tap/noop-app
 ```
 
 Apple silicon only, macOS 14 or later. The app is ad-hoc signed and not notarized, so the cask strips the quarantine attribute after install. It does not update itself: update with `brew upgrade --cask noop-app`. To bump the cask, edit `version` and `sha256` in `Casks/noop-app.rb`.
+
+## Nex
+
+```sh
+brew install --cask jinzhongjia/tap/nex
+```
+
+Apple silicon only, macOS 14 or later. Upstream ships an ad-hoc signed, not notarized app, so the cask strips the quarantine attribute after install. The app updates itself; `brew upgrade --cask nex` also works. Programs keep running in the `nexd` session server after the window closes, so uninstalling does not end them (`Nex.app/Contents/MacOS/nexd --stop` does). To bump the cask by hand, run `brew bump-cask-pr --version <new> jinzhongjia/tap/nex` or edit `version` and `sha256` in `Casks/nex.rb`; the macOS archive's checksum is in the release's `SHA256SUMS`.
 
 ## TailRemote
 
