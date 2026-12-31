@@ -10,23 +10,23 @@ class Noop < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jinzhongjia/noop/releases/download/v1.4.11/noop-v1.4.11-darwin-arm64.tar.gz"
-      sha256 "1dbefd231b94c76b09ebff014273e2e39a850c25ee6d628a895d0d9e360313f9"
+      url "https://github.com/jinzhongjia/noop/releases/download/v1.4.13/noop-v1.4.13-darwin-arm64.tar.gz"
+      sha256 "2960bc54ac264d20dd5bf8f5d64d5f17be0dddcb30c98d9878924455a829e816"
     end
     on_intel do
-      url "https://github.com/jinzhongjia/noop/releases/download/v1.4.11/noop-v1.4.11-darwin-x64.tar.gz"
-      sha256 "81cab2018e0f3d29cd4f6655c600da608408f51e47b7f127a9010456ef571c78"
+      url "https://github.com/jinzhongjia/noop/releases/download/v1.4.13/noop-v1.4.13-darwin-x64.tar.gz"
+      sha256 "07ae7f4e5c1ac81562eaee6c434dd9a5b3e38c3a5f2b492f243c5a4e83634689"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jinzhongjia/noop/releases/download/v1.4.11/noop-v1.4.11-linux-arm64.tar.gz"
-      sha256 "0d9ecd9b5b329583bba5e65a1a28008089374c83979778ac657cf04f29297f05"
+      url "https://github.com/jinzhongjia/noop/releases/download/v1.4.13/noop-v1.4.13-linux-arm64.tar.gz"
+      sha256 "5ebb348f40c69e503b30eb261277749d3b7177197d51a3c664fbf5fc55b7f834"
     end
     on_intel do
-      url "https://github.com/jinzhongjia/noop/releases/download/v1.4.11/noop-v1.4.11-linux-x64.tar.gz"
-      sha256 "0d58732f1f98ca554d054b18fa22b33bbb49b41305102b82bd6166ac85388fc7"
+      url "https://github.com/jinzhongjia/noop/releases/download/v1.4.13/noop-v1.4.13-linux-x64.tar.gz"
+      sha256 "4b4163bb7d960655b7a8a31bc3f37f6f9e8c1cbb21484643ccafdacf8acc290f"
     end
   end
 
