@@ -1,6 +1,6 @@
 cask "noop-app" do
-  version "1.4.13"
-  sha256 "407e9f6970f6fead8292bcbdd317ff7ef35ad0c465207eb64f6395d37b2d60fa"
+  version "1.4.15"
+  sha256 "a7dc7e11c93b986b3996b36109b5bc9dfcd11d867bb056727506cf0654d01a47"
 
   url "https://github.com/jinzhongjia/noop/releases/download/v#{version}/noop-desktop-v#{version}-macos-arm64.dmg"
   name "Noop"
